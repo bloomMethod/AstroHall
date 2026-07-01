@@ -1,0 +1,234 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+      lang="spa"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>AstroHall</title>
+    <link rel="icon" href="img/x2.png" />
+  </head>
+  <body>
+    <section>
+      <div class="wrap">
+        <nav class="nav-bar">
+          <div class="logo">
+            <a href="index.html"><img src="img/x2.png" alt="" /></a>
+          </div>
+          <ul class="flex">
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="formacion.html">Formación</a></li>
+            <li><a href="sobremi.html">Sobre Mí</a></li>
+            <li><a href="contactame.html">Contacto</a></li>
+          </ul>
+          <div class="dropdown">
+            <span> Click Aquí </span>
+            <div class="dropdown-content">
+              <ul class="flex">
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="formacion.html">Formación</a></li>
+                <li><a href="sobremi.html">Sobre Mí</a></li>
+                <li><a href="contactame.html">Contacto</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <h1 class="titulo">Astrologia Tradicional</h1>
+        <p>
+          <span
+            >Lecturas Privadas y Formación Completa Basada en Astrología
+            Tradicional</span
+          >
+        </p>
+      </div>
+    </section>
+    <main>
+      <!-- <div class="div-content">
+        <h2 class="titulo-contacto">Entra en contacto conmigo</h2>
+        <p class="xenon">
+          <span class="colorblack"
+            >¿Deseas agendar una sesión o tienes dudas ? Puedes contactarme por
+            WhatsApp o seguirme en redes:</span
+          >
+        </p>
+        <ul>
+          <li>
+            <a href="https://wa.link/1gwiu5" target="_blank">WhatsApp</a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@sarastrologia" target="_blank"
+              >Tiktok</a
+            >
+          </li>
+          <li>
+            <a href="https://www.instagram.com/sarastrologia/" target="_blank"
+              >Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@Sarastrologia" target="_blank"
+              >Youtube</a
+            >
+          </li>
+          <li>
+            <a href="#" target="_blank">Telegram</a>
+          </li>
+        </ul>
+        <div class="formulario">
+          <form action="https://formspree.io/f/maqozzeq" method="POST">
+            <label>
+              Tu email:
+              <input type="email" name="email" />
+            </label>
+            <label>
+              Tu mensaje :
+              <textarea name="message"></textarea>
+            </label>
+
+            <button type="submit" class="btn-youtube" role="button">
+              Enviar
+            </button>
+          </form>
+        </div>
+      </div> -->
+      <main>
+        <div class="div-content">
+          <h2 class="titulo-contacto">Reserva tu sesión / formación</h2>
+
+          <p class="xenon">
+            <span class="colorblack">
+              Para reservar más rápido, escríbeme por WhatsApp. Si no puedes
+              usar WhatsApp, completa el formulario y te respondo en 24–48h.
+            </span>
+          </p>
+
+          <!-- CTA principal (WhatsApp) -->
+          <div class="contacto-cta">
+            <a href="https://wa.link/n560ge" target="_blank" class="btn">
+              👉 Reservar por WhatsApp
+            </a>
+
+            <a href="https://wa.link/n560ge" target="_blank" class="btn-dudas">
+              Tengo una duda rápida
+            </a>
+
+            <p class="contacto-nota">
+              Para agilizar: indícame el <strong>servicio</strong> (Carta Natal
+              / Revolución Solar / Sinastría / Acompañamiento / Programa), tu
+              <strong>disponibilidad</strong> y tu
+              <strong>zona horaria</strong>.
+            </p>
+          </div>
+
+          <hr class="separador" />
+
+          <!-- Formulario (fallback) -->
+          <h3 class="titulo-form">Si no puedes usar WhatsApp</h3>
+
+          <div class="formulario">
+            <form action="https://formspree.io/f/maqozzeq" method="POST">
+              <label>
+                Tu nombre:
+                <input type="text" name="nombre" required />
+              </label>
+
+              <label>
+                Tu email:
+                <input type="email" name="email" required />
+              </label>
+
+              <label>
+                ¿Qué deseas reservar?
+                <select name="servicio" required>
+                  <option value="" selected disabled>
+                    Selecciona una opción
+                  </option>
+                  <option value="Carta Natal">Carta Natal – 80€</option>
+                  <option value="Revolución Solar">
+                    Revolución Solar – 100€
+                  </option>
+                  <option value="Sinastría">Sinastría – 150€</option>
+                  <option value="Acompañamiento">Acompañamiento – 120€</option>
+                  <option value="Programa Iniciación 1:1">
+                    Programa Iniciación 1:1 – 280€
+                  </option>
+                </select>
+              </label>
+
+              <label>
+                Tu zona horaria / país:
+                <input
+                  type="text"
+                  name="zona_horaria"
+                  placeholder="Ej: España (CET), Francia (CET), México (CDT)..."
+                />
+              </label>
+
+              <label>
+                Disponibilidad (días/horas):
+                <input
+                  type="text"
+                  name="disponibilidad"
+                  placeholder="Ej: Lun–Jue 18:00–21:00"
+                />
+              </label>
+
+              <label>
+                Tu mensaje:
+                <textarea
+                  name="message"
+                  rows="6"
+                  placeholder="Cuéntame brevemente tu situación o lo que buscas."
+                ></textarea>
+              </label>
+
+              <button type="submit" class="btn-youtube" role="button">
+                Enviar solicitud
+              </button>
+
+              <p class="contacto-nota">
+                Si es <strong>Carta Natal</strong>, recuerda incluir:
+                <strong>fecha</strong>, <strong>hora</strong> y
+                <strong>lugar</strong> de nacimiento (si no conoces la hora,
+                dímelo igualmente).
+              </p>
+            </form>
+          </div>
+
+          <hr class="separador" />
+
+          <!-- Redes (secundario) -->
+          <h3 class="titulo-form">Mis redes</h3>
+          <ul class="redes-contacto">
+            <li>
+              <a href="https://www.tiktok.com/@sarastrologia" target="_blank"
+                >TikTok</a
+              >
+            </li>
+            <li>
+              <a href="https://www.instagram.com/sarastrologia/" target="_blank"
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@Sarastrologia" target="_blank"
+                >YouTube</a
+              >
+            </li>
+          </ul>
+        </div>
+      </main>
+    </main>
+    <footer>
+      <h2>
+        © Astrologia Tradicional / Sarastrologia - Todos los derechos reservados
+        2025
+      </h2>
+    </footer>
+    <script src="dropdown.js"></script>
+  </body>
+</html>
